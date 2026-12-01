@@ -1,14 +1,14 @@
 {
   "success": [
     {
-      "name": "loyalsoldier-gfw",
-      "category": "Proxy",
-      "count": 4484
-    },
-    {
       "name": "gfwlist",
       "category": "Proxy",
       "count": 4441
+    },
+    {
+      "name": "loyalsoldier-gfw",
+      "category": "Proxy",
+      "count": 4484
     },
     {
       "name": "loyalsoldier-proxy",
@@ -28,14 +28,14 @@
     {
       "name": "loyalsoldier-reject",
       "category": "Reject",
-      "count": 205505
+      "count": 207910
     }
   ],
   "failed": [],
   "counts": {
     "Proxy": 27029,
     "Direct": 110152,
-    "Reject": 205552
+    "Reject": 207957
   },
-  "timestamp": "2026-11-30T09:46:09.038826+08:00"
+  "timestamp": "2026-12-01T17:13:02.532852+08:00"
 }
