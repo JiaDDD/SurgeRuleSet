@@ -1,7 +1,7 @@
 # SurgeRuleSet - PROXY
-# Updated: 2026-12-02 23:54:22 CST
-# Sources: gfwlist, loyalsoldier-gfw, loyalsoldier-proxy
-# Total: 27028
+# Updated: 2026-12-04 04:23:53 CST
+# Sources: gfwlist, loyalsoldier-proxy, loyalsoldier-gfw
+# Total: 27030
 # Repo: https://github.com/Zheng-JD/SurgeRuleSet
 #
 DOMAIN-SUFFIX,000webhost.com
@@ -24065,6 +24065,7 @@ DOMAIN-SUFFIX,viacomcbspressexpress.com
 DOMAIN-SUFFIX,viber.co
 DOMAIN-SUFFIX,viber.com
 DOMAIN-SUFFIX,viber.me
+DOMAIN-SUFFIX,vibes.ai
 DOMAIN-SUFFIX,victimsofcommunism.org
 DOMAIN-SUFFIX,vid.me
 DOMAIN-SUFFIX,vidble.com
@@ -26434,6 +26435,7 @@ DOMAIN-SUFFIX,yazhouse8.com
 DOMAIN-SUFFIX,yb-payment.ru
 DOMAIN-SUFFIX,yccdn.ru
 DOMAIN-SUFFIX,yclients.com
+DOMAIN-SUFFIX,yclients.ru
 DOMAIN-SUFFIX,ycombinator.com
 DOMAIN-SUFFIX,ydb.tech
 DOMAIN-SUFFIX,ydn.com.tw
