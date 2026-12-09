@@ -1,7 +1,7 @@
 # SurgeRuleSet - PROXY
-# Updated: 2026-12-08 14:37:52 CST
-# Sources: gfwlist, loyalsoldier-gfw, loyalsoldier-proxy
-# Total: 27042
+# Updated: 2026-12-09 12:31:04 CST
+# Sources: loyalsoldier-gfw, gfwlist, loyalsoldier-proxy
+# Total: 27046
 # Repo: https://github.com/Zheng-JD/SurgeRuleSet
 #
 DOMAIN-SUFFIX,000webhost.com
@@ -3532,6 +3532,7 @@ DOMAIN-SUFFIX,bili2.cc
 DOMAIN-SUFFIX,bili888.com
 DOMAIN-SUFFIX,bili999.com
 DOMAIN-SUFFIX,bilibili.tv
+DOMAIN-SUFFIX,bilinovel.com
 DOMAIN-SUFFIX,biliplus.com
 DOMAIN-SUFFIX,biliworld.com
 DOMAIN-SUFFIX,bill-safe.com
@@ -11594,6 +11595,8 @@ DOMAIN-SUFFIX,hp-invent.info
 DOMAIN-SUFFIX,hp-mns.com
 DOMAIN-SUFFIX,hp-printing.com
 DOMAIN-SUFFIX,hp-webplatform.com
+DOMAIN-SUFFIX,hp-ww.com
+DOMAIN-SUFFIX,hp.com
 DOMAIN-SUFFIX,hp.company
 DOMAIN-SUFFIX,hp.io
 DOMAIN-SUFFIX,hp3d.com
@@ -11616,6 +11619,7 @@ DOMAIN-SUFFIX,hpcmw.net
 DOMAIN-SUFFIX,hpcodewarsbcn.com
 DOMAIN-SUFFIX,hpcomputers.com
 DOMAIN-SUFFIX,hpcomputerservices.com
+DOMAIN-SUFFIX,hpconnected.com
 DOMAIN-SUFFIX,hpconnected.net
 DOMAIN-SUFFIX,hpconnected.org
 DOMAIN-SUFFIX,hpconnected.us
