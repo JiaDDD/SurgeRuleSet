@@ -1,7 +1,7 @@
 # SurgeRuleSet - PROXY
-# Updated: 2026-12-11 17:57:30 CST
-# Sources: loyalsoldier-proxy, gfwlist, loyalsoldier-gfw
-# Total: 27043
+# Updated: 2026-12-12 18:23:30 CST
+# Sources: gfwlist, loyalsoldier-gfw, loyalsoldier-proxy
+# Total: 27044
 # Repo: https://github.com/Zheng-JD/SurgeRuleSet
 #
 DOMAIN-SUFFIX,000webhost.com
@@ -4686,6 +4686,7 @@ DOMAIN-SUFFIX,buycheapbeatsbydreshop.com
 DOMAIN-SUFFIX,buycheapbeatsdreuk.com
 DOMAIN-SUFFIX,buydrdrebeatbox.com
 DOMAIN-SUFFIX,buyfast-paysmart.net
+DOMAIN-SUFFIX,buygpt.pro
 DOMAIN-SUFFIX,buyingfacebooklikes.com
 DOMAIN-SUFFIX,buyitnow.com
 DOMAIN-SUFFIX,buyitnow.net
