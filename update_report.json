@@ -13,12 +13,12 @@
     {
       "name": "loyalsoldier-proxy",
       "category": "Proxy",
-      "count": 27231
+      "count": 27238
     },
     {
       "name": "loyalsoldier-direct",
       "category": "Direct",
-      "count": 108587
+      "count": 108551
     },
     {
       "name": "pgl-yoyo",
@@ -28,14 +28,14 @@
     {
       "name": "loyalsoldier-reject",
       "category": "Reject",
-      "count": 212490
+      "count": 212797
     }
   ],
   "failed": [],
   "counts": {
-    "Proxy": 27044,
-    "Direct": 108587,
-    "Reject": 212538
+    "Proxy": 27051,
+    "Direct": 108551,
+    "Reject": 212845
   },
-  "timestamp": "2026-12-12T18:23:29.060684+08:00"
+  "timestamp": "2026-12-13T16:21:06.852301+08:00"
 }
