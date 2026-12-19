@@ -1,7 +1,7 @@
 # SurgeRuleSet - DIRECT
-# Updated: 2026-12-19 07:18:12 CST
+# Updated: 2026-12-20 06:43:34 CST
 # Sources: loyalsoldier-direct
-# Total: 108244
+# Total: 108245
 # Repo: https://github.com/Zheng-JD/SurgeRuleSet
 #
 DOMAIN-SUFFIX,0.zone
@@ -33053,6 +33053,7 @@ DOMAIN-SUFFIX,flaredup.com
 DOMAIN-SUFFIX,flash8.net
 DOMAIN-SUFFIX,flash8f.com
 DOMAIN-SUFFIX,flashcat.cloud
+DOMAIN-SUFFIX,flashduty.com
 DOMAIN-SUFFIX,flashgame163.com
 DOMAIN-SUFFIX,flashgene.com
 DOMAIN-SUFFIX,flashkrypton.com
