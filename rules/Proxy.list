@@ -1,7 +1,7 @@
 # SurgeRuleSet - PROXY
-# Updated: 2026-12-21 07:00:46 CST
+# Updated: 2026-12-22 09:57:11 CST
 # Sources: gfwlist, loyalsoldier-gfw, loyalsoldier-proxy
-# Total: 26726
+# Total: 26727
 # Repo: https://github.com/Zheng-JD/SurgeRuleSet
 #
 DOMAIN-SUFFIX,000webhost.com
@@ -24270,6 +24270,7 @@ DOMAIN-SUFFIX,vodafoneziggo.nl
 DOMAIN-SUFFIX,voicettank.org
 DOMAIN-SUFFIX,vokevr.com
 DOMAIN-SUFFIX,vol.moe
+DOMAIN-SUFFIX,volna.top
 DOMAIN-SUFFIX,volvo-truck.nl
 DOMAIN-SUFFIX,volvo.ca
 DOMAIN-SUFFIX,volvo.com
