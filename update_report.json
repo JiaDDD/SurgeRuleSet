@@ -1,11 +1,6 @@
 {
   "success": [
     {
-      "name": "gfwlist",
-      "category": "Proxy",
-      "count": 4450
-    },
-    {
       "name": "loyalsoldier-gfw",
       "category": "Proxy",
       "count": 4493
@@ -16,14 +11,19 @@
       "count": 26829
     },
     {
+      "name": "gfwlist",
+      "category": "Proxy",
+      "count": 4450
+    },
+    {
       "name": "loyalsoldier-direct",
       "category": "Direct",
-      "count": 108152
+      "count": 108106
     },
     {
       "name": "loyalsoldier-reject",
       "category": "Reject",
-      "count": 217549
+      "count": 217932
     },
     {
       "name": "pgl-yoyo",
@@ -34,8 +34,8 @@
   "failed": [],
   "counts": {
     "Proxy": 26727,
-    "Direct": 108152,
-    "Reject": 217599
+    "Direct": 108106,
+    "Reject": 217981
   },
-  "timestamp": "2026-12-22T09:57:06.789389+08:00"
+  "timestamp": "2026-12-23T08:07:16.212502+08:00"
 }
