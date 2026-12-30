@@ -6,36 +6,36 @@
       "count": 4491
     },
     {
-      "name": "loyalsoldier-direct",
-      "category": "Direct",
-      "count": 108044
-    },
-    {
-      "name": "loyalsoldier-proxy",
-      "category": "Proxy",
-      "count": 26871
-    },
-    {
       "name": "loyalsoldier-gfw",
       "category": "Proxy",
       "count": 4534
     },
     {
+      "name": "loyalsoldier-proxy",
+      "category": "Proxy",
+      "count": 26988
+    },
+    {
+      "name": "loyalsoldier-direct",
+      "category": "Direct",
+      "count": 108515
+    },
+    {
       "name": "pgl-yoyo",
       "category": "Reject",
-      "count": 3571
+      "count": 3572
     },
     {
       "name": "loyalsoldier-reject",
       "category": "Reject",
-      "count": 218685
+      "count": 222085
     }
   ],
   "failed": [],
   "counts": {
-    "Proxy": 26770,
-    "Direct": 108044,
-    "Reject": 218731
+    "Proxy": 26879,
+    "Direct": 108515,
+    "Reject": 222126
   },
-  "timestamp": "2026-12-29T10:44:14.558585+08:00"
+  "timestamp": "2026-12-30T09:08:19.794084+08:00"
 }
