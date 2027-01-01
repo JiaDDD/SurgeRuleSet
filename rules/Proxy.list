@@ -1,6 +1,6 @@
 # SurgeRuleSet - PROXY
-# Updated: 2026-12-31 08:51:05 CST
-# Sources: gfwlist, loyalsoldier-gfw, loyalsoldier-proxy
+# Updated: 2027-01-01 09:08:30 CST
+# Sources: gfwlist, loyalsoldier-proxy, loyalsoldier-gfw
 # Total: 26885
 # Repo: https://github.com/Zheng-JD/SurgeRuleSet
 #
@@ -15200,7 +15200,6 @@ DOMAIN-SUFFIX,mickey.tv
 DOMAIN-SUFFIX,mickybells.com
 DOMAIN-SUFFIX,micoach.com
 DOMAIN-SUFFIX,microad.co.jp
-DOMAIN-SUFFIX,microad.jp
 DOMAIN-SUFFIX,microbit.org
 DOMAIN-SUFFIX,microsoft-falcon.io
 DOMAIN-SUFFIX,microsoft-give.com
@@ -23137,6 +23136,7 @@ DOMAIN-SUFFIX,tsumino.com
 DOMAIN-SUFFIX,tsundora.com
 DOMAIN-SUFFIX,tsuradou.noonvob.com
 DOMAIN-SUFFIX,tsyum.com
+DOMAIN-SUFFIX,tt.ru
 DOMAIN-SUFFIX,tt1069.com
 DOMAIN-SUFFIX,ttcdn-us.com
 DOMAIN-SUFFIX,ttl.com.tw
